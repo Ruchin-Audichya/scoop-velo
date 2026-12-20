@@ -1,0 +1,37 @@
+{
+  "version": "1.7.0",
+  "description": "Unofficial native WhatsApp desktop client built with Rust and GPUI (MIT, not affiliated with Meta).",
+  "homepage": "https://github.com/Ruchin-Audichya/velo",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/Ruchin-Audichya/velo/releases/download/v1.7.0/Velo-1.7.0-x64-portable.zip",
+      "hash": "e4c7654900b233162af20f0b8301cd3e4cf7b6bf1f8a4d47af063a871310ae59"
+    }
+  },
+  "bin": [
+    "velo.exe",
+    "velo-cli.exe"
+  ],
+  "shortcuts": [
+    [
+      "velo.exe",
+      "Velo"
+    ]
+  ],
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/Ruchin-Audichya/velo/releases/download/v$version/Velo-$version-x64-portable.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  },
+  "notes": [
+    "Unofficial WhatsApp client, not affiliated with Meta (ToS risk applies).",
+    "Binaries are unsigned; Windows 11 Smart App Control may block execution."
+  ]
+}
