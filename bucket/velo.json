@@ -1,12 +1,12 @@
 {
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "Unofficial native WhatsApp desktop client built with Rust and GPUI (MIT, not affiliated with Meta).",
   "homepage": "https://github.com/Ruchin-Audichya/velo",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Ruchin-Audichya/velo/releases/download/v1.7.0/Velo-1.7.0-x64-portable.zip",
-      "hash": "e4c7654900b233162af20f0b8301cd3e4cf7b6bf1f8a4d47af063a871310ae59"
+      "url": "https://github.com/Ruchin-Audichya/velo/releases/download/v1.7.1/Velo-1.7.1-x64-portable.zip",
+      "hash": "05662608f8b8ba3811b2c0d45d276e15ac770398206447f54eb413a9c6aabfa2"
     }
   },
   "bin": [
